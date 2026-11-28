@@ -11,6 +11,8 @@
   personagem do projeto `jogoTeste` como base visual e plano de port.
 - [`SPRITE_SHEET_BRIEF.md`](SPRITE_SHEET_BRIEF.md) — análise do SANABI,
   poses faltantes e prompts para gerar o sprite sheet completo.
+- [`GAME_DESIGN_DOCUMENT.md`](GAME_DESIGN_DOCUMENT.md) — documento de design,
+  mundo, personagens, narrativa e mecânicas de Pindorama.
 - [`CHARACTER_DESIGN_PROMPT.md`](CHARACTER_DESIGN_PROMPT.md) — prompt único
   para o sprite sheet do protagonista ciborgue (sem mãos; foice + martelo).
 - [`DAMAGE_SYSTEM_PLAN.md`](DAMAGE_SYSTEM_PLAN.md) — plano do dano híbrido,

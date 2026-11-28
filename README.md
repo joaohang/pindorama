@@ -43,6 +43,8 @@ O HUD mostra o prompt do QTE/estilingue. Detalhes de design e estados em
 ## Documentação
 
 - [`docs/00-INDEX.md`](docs/00-INDEX.md) — índice geral.
+- [`docs/GAME_DESIGN_DOCUMENT.md`](docs/GAME_DESIGN_DOCUMENT.md) — documento
+  de design, mundo, personagens, narrativa e mecânicas.
 - [`docs/GAME_RULES.md`](docs/GAME_RULES.md) — **Mechanics / Rules Spec**:
   regras atuais de movimento, gancho, parede, caixas, laser, bola e inimigos.
 - [`docs/TILESET_BRIEF.md`](docs/TILESET_BRIEF.md) — contexto e prompt para
