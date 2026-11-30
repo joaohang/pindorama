@@ -6,6 +6,11 @@ jogável do Pindorama.
 Jump/Hang. Wall cling/climb ainda usam placeholders estáticos.  
 **Referência de design:** SANABI, sem copiar personagem, arte ou animações.
 
+> **Atualização canônica:** a lista completa e atualizada de animações está em
+> [`PLAYER_ANIMATION_TABLE.md`](PLAYER_ANIMATION_TABLE.md). O personagem
+> **não tem mãos**; usa foice vermelha e martelo ciano. O combate existe como
+> P1 nessa tabela. Onde este documento divergir, vale a tabela.
+
 ## 1. O jogo
 
 Pindorama é um platformer 2D de precisão e momentum, em pixel art cyberpunk
@@ -74,7 +79,8 @@ regras próprias:
 - wall cling/climb;
 - inimigos QTE/estilingue;
 - caixas/puzzle;
-- sem espada, sem charged dash, sem controle de robô, sem veículo.
+- sem armas de fogo, sem charged dash, sem controle de robô, sem veículo.
+- o combate P1 usa a foice e o martelo já integrados aos braços.
 
 ## 4. O que já existe × o que falta
 
@@ -133,7 +139,8 @@ Prioridade **P0** = necessário para a jogabilidade atual.
 
 ### O que **não** pedir agora
 
-- espada/ataque corpo a corpo;
+- armas de fogo;
+- combate no primeiro lote P0; foice/martelo são P1;
 - charged dash;
 - controle de robô;
 - veículo;
@@ -181,11 +188,12 @@ com colunas:
 animation,frame,column,row,fps,loop,pivot_x,pivot_y,notes
 ```
 
-### Muzzle/hand markers
+### Muzzle markers
 
-Se a IA conseguir, informar no manifest a posição aproximada da mão direita e
-esquerda em cada frame de hook, em pixels locais (0–80). Isso ajuda a alinhar a
-corda do Pindorama, que é desenhada pelo motor.
+Se a IA conseguir, informar no manifest a posição aproximada da **ponta da
+foice vermelha** e da **cabeça do martelo ciano** em cada frame de hook, em
+pixels locais (0–80). Isso ajuda a alinhar a corda do Pindorama, que é desenhada
+pelo motor. Não existem mãos.
 
 ## 6. Regras de pose
 
@@ -200,8 +208,9 @@ corda do Pindorama, que é desenhada pelo motor.
 
 ### Parede
 
-- Wall cling: corpo de lado, quadril perto, **2 mãos + 2 pés**.
-- Climb up: alternância diagonal (mão oposta ao pé), 6 frames.
+- Wall cling: corpo de lado, quadril perto, **antebraços/ferramentas + pés**;
+  sem mãos.
+- Climb up: alternância diagonal (ferramenta oposta ao pé), 6 frames.
 - Climb down: joelhos mais dobrados, movimento controlado.
 - Wall jump: 3 frames — compressão, impulso, saída.
 

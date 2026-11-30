@@ -3,6 +3,11 @@
 Prompt único para gerar o **sprite sheet jogável** do protagonista.  
 Não é uma folha de turnaround/design: são frames de animação em células 80×80.
 
+> **Atualização:** a tabela canônica com todas as animações, prioridades e
+> grupos de entrega está em
+> [`PLAYER_ANIMATION_TABLE.md`](PLAYER_ANIMATION_TABLE.md). Este prompt cobre o
+> lote visual principal; a tabela acrescenta inimigos, combate P1 e interações.
+
 ## Prompt
 
 ```text

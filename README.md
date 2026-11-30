@@ -53,6 +53,8 @@ O HUD mostra o prompt do QTE/estilingue. Detalhes de design e estados em
   do personagem do `jogoTeste` como base visual.
 - [`docs/SPRITE_SHEET_BRIEF.md`](docs/SPRITE_SHEET_BRIEF.md) — contexto,
   análise do SANABI e prompts para gerar o sprite sheet completo.
+- [`docs/PLAYER_ANIMATION_TABLE.md`](docs/PLAYER_ANIMATION_TABLE.md) — tabela
+  canônica de animações do jogador e grupos de sprite sheet.
 - [`docs/CHARACTER_DESIGN_PROMPT.md`](docs/CHARACTER_DESIGN_PROMPT.md) — prompt
   do sprite sheet do protagonista ciborgue (foice + martelo, sem mãos).
 - [`docs/CRAFTPIX_TILESET_ANALYSIS.md`](docs/CRAFTPIX_TILESET_ANALYSIS.md) —

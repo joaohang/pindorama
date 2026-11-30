@@ -11,6 +11,8 @@
   personagem do projeto `jogoTeste` como base visual e plano de port.
 - [`SPRITE_SHEET_BRIEF.md`](SPRITE_SHEET_BRIEF.md) — análise do SANABI,
   poses faltantes e prompts para gerar o sprite sheet completo.
+- [`PLAYER_ANIMATION_TABLE.md`](PLAYER_ANIMATION_TABLE.md) — tabela canônica de
+  todas as animações do jogador, frames, prioridades e grupos de entrega.
 - [`GAME_DESIGN_DOCUMENT.md`](GAME_DESIGN_DOCUMENT.md) — documento de design,
   mundo, personagens, narrativa e mecânicas de Pindorama.
 - [`CHARACTER_DESIGN_PROMPT.md`](CHARACTER_DESIGN_PROMPT.md) — prompt único
